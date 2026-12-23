@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main(void) {
+    int n, m, ans;
+    puts("Player: Aaditya Mhatre");
+    srand((unsigned)time(NULL));
+    printf("Choose table: ");
+    fflush(stdout);
+    scanf("%d", &n);
+    m = rand() % 10 + 1;
+    printf("%d x %d = ", n, m);
+    fflush(stdout);
+    scanf("%d", &ans);
+    if (ans == n * m) puts("Correct!");
+    else printf("Answer: %d\n", n * m);
+    return 0;
+}
